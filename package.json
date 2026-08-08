@@ -32,9 +32,9 @@
     "lru-cache": "^6.0.0"
   },
   "devDependencies": {
-    "standard": "^16.0.3",
+    "standard": "^17.1.2",
     "standard-version": "^9.1.0",
-    "tap": "^14.11.0"
+    "tap": "^21.7.5"
   },
   "files": [
     "index.js",
